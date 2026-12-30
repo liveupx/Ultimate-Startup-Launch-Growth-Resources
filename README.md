@@ -84,6 +84,7 @@ All lists are curated to promote discoverability across:
 | 12 | [SourceForge](https://sourceforge.net) | OSS Hosting | Open Source |
 | 13 | [Softonic](https://softonic.com) | Software Reviews | Consumer |
 | 14 | [SaaSHub](https://saashub.com) | SaaS Alternatives | SaaS |
+| 15 | [Altworthy](https://altworthy.com/submit) | Software directory | Alternatives to Big Tech apps. Free listing, optional paid placement. |
 
 ---
 
